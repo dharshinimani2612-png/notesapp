@@ -1,0 +1,300 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #e9edf2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Mobile Phone Frame */
+.phone {
+  width: 375px;
+  height: 760px;
+  background: #f8f9fb;
+  border-radius: 32px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  border: 8px solid #1f2937;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header h1 {
+  font-size: 22px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.header-actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #374151;
+}
+
+/* Screens */
+.screen {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: none;
+  flex-direction: column;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* Search Bar */
+.search-box {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Note Cards */
+.note-card {
+  background: #ffffff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #4f46e5;
+  cursor: pointer;
+}
+
+.note-card.green-border {
+  border-left-color: #10b981;
+}
+
+.note-card.amber-border {
+  border-left-color: #f59e0b;
+}
+
+.note-card h3 {
+  font-size: 16px;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.note-card p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.note-meta-small {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.note-quick-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e5e7eb;
+}
+
+.chip {
+  font-size: 11px;
+  background: #f3f4f6;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #374151;
+}
+
+/* Floating + Button */
+.fab {
+  position: absolute;
+  bottom: 82px;
+  right: 22px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  font-size: 30px;
+  border: none;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  font-size: 13px;
+  color: #6b7280;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.nav-btn.active {
+  color: #4f46e5;
+}
+
+/* Folders */
+.folder-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Editor Screen */
+.editor-title {
+  width: 100%;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.editor-meta {
+  font-size: 12px;
+  color: #6b7280;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.editor-body {
+  flex: 1;
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 15px;
+  line-height: 1.6;
+  resize: none;
+  color: #1f2937;
+}
+
+/* Editor Toolbar */
+.toolbar {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 6px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tool-btn {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #111827;
+  font-weight: 600;
+}
+
+.tool-btn:hover {
+  background: #e0e7ff;
+  color: #4f46e5;
+}
+
+/* Style Panel (Aa options) */
+.sub-panel {
+  background: #ffffff;
+  padding: 10px;
+  border-top: 1px solid #e5e7eb;
+  display: none;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+
+.sub-panel.show {
+  display: flex;
+}
+
+/* Save / Cancel Buttons */
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.btn-save {
+  flex: 1;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-cancel {
+  flex: 1;
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
